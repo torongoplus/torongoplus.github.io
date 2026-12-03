@@ -1,8 +1,8 @@
 #EXTM3U
 #=================================
 # Developed by: NUR MOHAMMAD MRIDHA 
-# Last Updated: 02:30:44 PM 02-12-2026
-# All channel : 76
+# Last Updated: 11:30:44 AM 03-12-2026
+# All channel : 74
 # Telegram Group: https://t.me/torongoplus
 # Official Website: https://torongoplus.vercel.app/
 #=================================
@@ -85,6 +85,10 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
 #EXTINF:-1 tvg-id="sony_aath_torongoplus" tvg-name="Sony Aath" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/03/images_93f8b8cbe60ccb7ffe207dae00ca330a_goplay_thumbnail.jpg?w=640" group-title="TorongoPlus",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+#EXTINF:-1 tvg-id="sony_yay_torongoplus" tvg-name="Sony Yay" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_426fc0a69b5dcfce57f53376f1dfd1a3_goplay_thumbnail.jpg?w=640" group-title="TorongoPlus",Sony Yay
+https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
+#EXTINF:-1 tvg-id="pogo_sd_torongoplus" tvg-name="Pogo SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_9cad6d7f1a5065930333e1aa351a168d_goplay_thumbnail.jpg?w=640" group-title="TorongoPlus",Pogo SD
+https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
 #EXTINF:-1 tvg-id="sony_sab_hd_torongoplus" tvg-name="Sony SAB HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_c5e3559930815055197d5346fa49fbbf_goplay_thumbnail.jpg" group-title="TorongoPlus",Sony SAB HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 #EXTINF:-1 tvg-id="sony_entertainmaint_hd_torongoplus" tvg-name="Sony Entertainmaint HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg" group-title="TorongoPlus",Sony Entertainmaint HD
